@@ -1,6 +1,6 @@
-![Header](https://capsule-render.vercel.app/api?type=soft&height=220&color=gradient&text=Khagani%20Mamedov&section=header&reversal=true&textBg=false&animation=fadeIn&desc=Full-Stack%20Engineer%20%C2%B7%20React%20%C2%B7%20TypeScript%20%C2%B7%20Node.js%20%C2%B7%20AI%2FLLM&descAlignY=75&descSize=20)
+![Header](https://capsule-render.vercel.app/api?type=soft&height=220&color=gradient&text=Khagani%20Mamedov&section=header&reversal=true&textBg=false&animation=fadeIn&desc=Full-Stack%20Engineer%20%C2%B7%20Node.js%20%C2%B7%20React%20%C2%B7%20TypeScript%20%C2%B7%20AI%2FLLM&descAlignY=75&descSize=20)
 
-I'm **Khagani** (pronounced _ha-QA-nee_), a Full-Stack Engineer in London. I build React and TypeScript front ends, Node.js APIs and AI features.
+I'm **Khagani** (pronounced _ha-QA-nee_), a Full-Stack Engineer in London. I build Node.js APIs, React and TypeScript front ends, and AI features.
 
 - **4+ years** of professional React, 3 of them with TypeScript, in e-commerce and fintech
 - At work: a size-recommendation widget used by thousands of shoppers a day on luxury retailers' product pages, and part of the Node.js backend behind its Shopify analytics
@@ -26,4 +26,4 @@ I'm **Khagani** (pronounced _ha-QA-nee_), a Full-Stack Engineer in London. I bui
 
 ## Tech
 
-![Tech stack](https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind,html,css,nodejs,fastify,express,graphql,postgres,mongodb,prisma,redis,supabase,docker,githubactions,gitlab,cloudflare,vercel,vite,vitest,jest&perline=13)
+![Tech stack](https://skillicons.dev/icons?i=nodejs,fastify,express,react,nextjs,ts,js,redux,tailwind,html,css,graphql,postgres,mongodb,prisma,redis,supabase,docker,githubactions,gitlab,cloudflare,vercel,vite,vitest,jest&perline=13)
